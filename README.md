@@ -1,16 +1,71 @@
-# React + Vite
+# React Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A personal portfolio homepage built with React + Vite, inspired by ([Portfolio UI - Web + Mobile](https://www.figma.com/design/MN2kUS2Fy3au1UOsEVWoY1/Portfolio-UI---Web---Mobile--Community-)).
 
-Currently, two official plugins are available:
+Built as part of a practice project covering React fundamentals: components, props, JSX, lists & keys, and ES6+ JavaScript.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Componentized layout i.e Header, Hero, Recent Posts, Featured Works, Footer
+- Dynamic rendering of posts and work items from data arrays using `.map()` and props
+- Responsive flexbox layouts
+- Social icons via `react-icons`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the Oxlint configuration
+- [React](https://react.dev/)
+- [Vite](https://vitejs.dev/)
+- Plain CSS
+- [react-icons](https://react-icons.github.io/react-icons/)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Getting Started
+
+Clone the repo and install dependencies:
+
+```bash
+git clone https://github.com/superdev69/react-portfolio.git
+cd react-portfolio
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Then open the local URL printed in your terminal (usually `http://localhost:5173`).
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── Header.jsx
+│   ├── Hero.jsx
+│   ├── RecentPosts.jsx
+│   ├── PostCard.jsx
+│   ├── FeaturedWorks.jsx
+│   ├── WorkItem.jsx
+│   └── Footer.jsx
+├── App.jsx
+├── App.css
+└── main.jsx
+```
+
+## What I Learned
+
+- Breaking a design into reusable components
+- Passing data with props and destructuring
+- Rendering lists with `.map()` and using `key` props correctly
+- Flexbox layout patterns for nav bars, cards, and image/text sections
+- Debugging real issues: JSX syntax rules (self-closing tags), filename casing on imports, and CSS cascade/inheritance quirks
+
+## Next Steps
+
+- Add a dynamic product listing project with `useState` and filter buttons
+- Explore React Router for multi-page navigation (Blog, Work, Contact)
+
+## License
+
+This project is for personal/educational use.
